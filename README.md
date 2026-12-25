@@ -1,16 +1,23 @@
-## Hi there 👋
+# Yo, I'm SilentGhost49
 
-<!--
-**SilentGhost49/SilentGhost49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Getting better at Swift
 
-Here are some ideas to get you started:
+> Greetings! I'm a hobbyist developer. Working mostly in C & Linux. Loves hiking. Speaks Spanish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Go & PostgreSQL, Scala, Go & Docker, TypeScript & Next.js, Rust & Linux.
+
+**Any fun fact?**
+I have rewritten this README more than once.
+
+**What are you working on right now?**
+Learning Swift and Haskell; Building a Rust rewrite of something; Exploring debugging.
+
+**What do you do?**
+I'm a database engineer. Making bits behave. Based in Los Angeles, CA.
+
+_Thanks for reading — feel free to look around._
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
